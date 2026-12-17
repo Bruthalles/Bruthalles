@@ -4,14 +4,14 @@
 
 Sou apaixonado por hardware. Uso minha criatividade para criar tecnologias que melhoram a vida das pessoas.  
 Entusiasmo e proatividade me mantêm de pé — sem perder a energia!  
-Atualmente estou me tornando **Analista de Sistemas** e **Desenvolvedor Fullstack .NET**. Também tenho grande interesse em **Robótica** e **IoT**.
+Atualmente estou cursando **Ciência da Computação** e quero ser **Desenvolvedor Fullstack .NET**. Também tenho grande interesse em **Robótica** e **IoT**.
 
 ---
 
 ### 🎓 Educação
 
 - **Análise e Desenvolvimento de Sistemas** — Estácio de Sá
-- **Ciência da Computação — Estácio de Sá**
+- **Ciência da Computação** — Estácio de Sá
 - **WEX End to End Engineering com C#, SQL Server, AWS, Docker e QA** (Curso)
 - **Riachuelo Cibersegurança - Linux e ethical hacking básico** (Curso)
 - **TOTVS - Engenharia de dados e machine learning** (Curso)
